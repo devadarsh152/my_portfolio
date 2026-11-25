@@ -1,0 +1,13 @@
+{
+  "name": "devadarsh-retro-portfolio",
+  "version": "2.1.0",
+  "description": "Retro Arcade Game Developer Portfolio for Devadarsh E with Illustrated Scroll Runner & Idle Bug/Knight Engine",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}

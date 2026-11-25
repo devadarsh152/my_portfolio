@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0d0b1a" />
+  <meta name="description" content="Devadarsh E — Game Developer building 2D worlds with Godot and GDScript." />
+  <title>DEVADARSH E // ARCADE PORTFOLIO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600;700&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="module" src="./script.js"></script>
+</head>
+<body>
+  <!-- Subtle Retro CRT Scanlines & Vignette -->
+  <div class="crt-scanlines" aria-hidden="true"></div>
+  <div class="crt-vignette" aria-hidden="true"></div>
+
+  <!-- Illustrated Hand-Drawn Scroll Runner Track -->
+  <div class="scroll-runner-track" aria-hidden="true">
+    <div class="scroll-runner" id="scrollRunner">
+      <span class="runner-sprite"></span>
+      <span class="runner-ground-glow"></span>
+    </div>
+  </div>
+
+  <!-- Top Arcade HUD Bar -->
+  <header class="arcade-hud">
+    <a class="hud-brand" href="#home">
+      <span class="insert-coin-dot"></span>
+      <span class="hud-logo">DEVADARSH.EXE</span>
+    </a>
+
+    <div class="hud-status-pill" id="systemStatusPill" title="Idle Bug Engine Status">
+      <span class="status-led" id="statusLed"></span>
+      <span id="statusText">SYS: CLEAN</span>
+      <button class="hud-mini-btn" id="triggerBugBtn" type="button" title="Test the Idle Bug & Runner Squash animation right now">SPAWN BUG</button>
+    </div>
+
+    <button class="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="hud-nav">
+      <a href="#about">01.BIO</a>
+      <a href="#skills">02.GEAR</a>
+      <a href="#projects">03.QUESTS</a>
+      <a href="#journey">04.LOG</a>
+      <a href="#resume">05.STATS</a>
+      <a class="hud-cta" href="#contact">CONTACT ↗</a>
+    </nav>
+  </header>
+
+  <main id="pageStage">
+    <!-- HERO SECTION -->
+    <section class="hero wrap" id="home">
+      <div class="hero-left">
+        <div class="arcade-badge corruptible">
+          <span class="badge-tag">PLAYER 01</span>
+          <span>2D GAME DEVELOPER · KERALA, INDIA</span>
+        </div>
+
+        <h1 class="hero-title corruptible">
+          CRAFTING<br>
+          <span class="neon-cyan">PLAYABLE</span><br>
+          <span class="neon-amber">WORLDS.</span>
+        </h1>
+
+        <p class="hero-desc corruptible">
+          Hey, I'm <strong>Devadarsh E</strong> — a third-year AI &amp; Data Science student engineering 2D games, tight physics loops, and interactive systems in <strong>Godot &amp; GDScript</strong>.
+        </p>
+
+        <div class="hero-buttons corruptible">
+          <a class="btn-retro btn-primary" href="#projects">
+            <span>▶ START QUESTS</span>
+          </a>
+          <a class="btn-retro btn-secondary" href="https://github.com/devadarsh152?tab=repositories" target="_blank" rel="noreferrer">
+            <span>GITHUB ↗</span>
+          </a>
+          <a class="btn-retro btn-secondary" href="https://www.linkedin.com/in/devadarsh-e-66a8a932a/" target="_blank" rel="noreferrer">
+            <span>LINKEDIN ↗</span>
+          </a>
+          <a class="btn-retro btn-ghost" href="assets/Devadarsh_E_Resume.pdf" target="_blank" rel="noreferrer">
+            <span>RESUME [PDF]</span>
+          </a>
+        </div>
+
+        <div class="hero-telemetry corruptible">
+          <div class="telemetry-item">
+            <span class="t-label">ENGINE</span>
+            <span class="t-val">GODOT 4.x</span>
+          </div>
+          <div class="telemetry-item">
+            <span class="t-label">LANGUAGE</span>
+            <span class="t-val">GDSCRIPT</span>
+          </div>
+          <div class="telemetry-item">
+            <span class="t-label">STATUS</span>
+            <span class="t-val green">OPEN TO INTERNSHIPS</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="cabinet-frame corruptible">
+          <div class="cabinet-top-bar">
+            <span>CAM_01 // DEVADARSH</span>
+            <span class="rec-indicator">● LIVE</span>
+          </div>
+          <div class="cabinet-screen">
+            <img src="assets/profile.jpg" alt="Portrait of Devadarsh E" class="profile-img" />
+            <div class="screen-glare"></div>
+          </div>
+          <div class="cabinet-footer">
+            <span>LVL 21 · B.TECH AI &amp; DS</span>
+            <span>CGPA 8.95</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RETRO MARQUEE -->
+    <div class="retro-marquee" aria-hidden="true">
+      <div class="marquee-inner">
+        <span>★ GODOT ENGINE</span>
+        <span>★ GDSCRIPT</span>
+        <span>★ 2D PHYSICS &amp; COLLISIONS</span>
+        <span>★ STATE MACHINES</span>
+        <span>★ GAME LOOPS</span>
+        <span>★ UNREAL &amp; BLUEPRINT</span>
+        <span>★ GODOT ENGINE</span>
+        <span>★ GDSCRIPT</span>
+        <span>★ 2D PHYSICS &amp; COLLISIONS</span>
+        <span>★ STATE MACHINES</span>
+        <span>★ GAME LOOPS</span>
+        <span>★ UNREAL &amp; BLUEPRINT</span>
+      </div>
+    </div>
+
+    <!-- 01. ABOUT -->
+    <section class="section wrap" id="about">
+      <div class="section-header corruptible">
+        <span class="sec-code">STAGE 01</span>
+        <h2>CHARACTER BIO</h2>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="about-layout">
+        <div class="retro-card bio-main corruptible">
+          <h3>Curious by nature. <span class="neon-cyan">Game Dev</span> by choice.</h3>
+          <p>
+            I'm pursuing my B.Tech in Artificial Intelligence &amp; Data Science at <strong>Vimal Jyothi Engineering College</strong>, driven by a passion for turning code into tactile, responsive games.
+          </p>
+          <p>
+            My focus is building 2D games from scratch using Godot and GDScript — experimenting with movement feel, collision architecture, state machines, and event-driven game loops.
+          </p>
+          <p>
+            Outside 2D indie experiments, I'm actively exploring <strong>Unreal Engine, Blueprint, and Verse</strong> to broaden my gameplay engineering toolkit.
+          </p>
+        </div>
+
+        <div class="stats-stack">
+          <div class="retro-card stat-box corruptible">
+            <span class="stat-num neon-amber">8.95</span>
+            <span class="stat-lbl">CURRENT CGPA</span>
+          </div>
+          <div class="retro-card stat-box corruptible">
+            <span class="stat-num neon-cyan">03+</span>
+            <span class="stat-lbl">SHIPPED PROTOTYPES</span>
+          </div>
+          <div class="retro-card stat-box corruptible">
+            <span class="stat-num neon-pink">2028</span>
+            <span class="stat-lbl">GRADUATION YEAR</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. SKILLS -->
+    <section class="section wrap" id="skills">
+      <div class="section-header corruptible">
+        <span class="sec-code">STAGE 02</span>
+        <h2>EQUIPPED GEAR &amp; SKILLS</h2>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="skills-cards">
+        <div class="retro-card skill-tier corruptible">
+          <div class="tier-head">
+            <span class="tier-badge primary">PRIMARY WEAPONS</span>
+            <span class="tier-lvl">MAXED</span>
+          </div>
+          <h3>Core Game Dev</h3>
+          <div class="chip-list">
+            <span class="retro-chip hot">Godot Engine 4</span>
+            <span class="retro-chip hot">GDScript</span>
+            <span class="retro-chip">2D Game Architecture</span>
+            <span class="retro-chip">Finite State Machines</span>
+          </div>
+        </div>
+
+        <div class="retro-card skill-tier corruptible">
+          <div class="tier-head">
+            <span class="tier-badge secondary">SIDEARMS</span>
+            <span class="tier-lvl">ACTIVE</span>
+          </div>
+          <h3>Programming</h3>
+          <div class="chip-list">
+            <span class="retro-chip">Python <small>(Beginner)</small></span>
+            <span class="retro-chip">C <small>(Beginner)</small></span>
+            <span class="retro-chip">Git &amp; GitHub</span>
+          </div>
+        </div>
+
+        <div class="retro-card skill-tier corruptible">
+          <div class="tier-head">
+            <span class="tier-badge exploring">SKILL TREE</span>
+            <span class="tier-lvl">UNLOCKING</span>
+          </div>
+          <h3>Currently Exploring</h3>
+          <div class="chip-list">
+            <span class="retro-chip cyan">Unreal Engine</span>
+            <span class="retro-chip cyan">Blueprint</span>
+            <span class="retro-chip cyan">Verse</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. PROJECTS -->
+    <section class="section wrap" id="projects">
+      <div class="section-header corruptible">
+        <span class="sec-code">STAGE 03</span>
+        <h2>COMPLETED QUESTS</h2>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="projects-grid">
+        <article class="retro-card project-box corruptible">
+          <div class="cartridge-media">
+            <img src="assets/flappy-bird.png" alt="Flappy Bird Clone gameplay screenshot" loading="lazy" />
+            <span class="cart-tag">QUEST 01 // ARCADE</span>
+          </div>
+          <div class="cartridge-body">
+            <div class="engine-line">GODOT 4.6 · GDSCRIPT</div>
+            <h3>Flappy Bird Clone</h3>
+            <p>A 2D arcade remake focused on tight impulse physics, game-state orchestration, and signal-driven scoring.</p>
+            <ul class="quest-bullets">
+              <li>Start, playing &amp; game-over state management</li>
+              <li>Timer-based procedural pipe spawning</li>
+              <li>Impulse flap physics &amp; decoupled score signals</li>
+            </ul>
+            <a class="btn-retro btn-card" href="https://github.com/devadarsh152/Flappy_Bird_Clone" target="_blank" rel="noreferrer">
+              VIEW SOURCE ON GITHUB ↗
+            </a>
+          </div>
+        </article>
+
+        <article class="retro-card project-box corruptible">
+          <div class="cartridge-media">
+            <img src="assets/dino-game.png" alt="Browser Dino Game gameplay screenshot" style="object-position: left bottom;" loading="lazy" />
+            <span class="cart-tag">QUEST 02 // RUNNER</span>
+          </div>
+          <div class="cartridge-body">
+            <div class="engine-line">GODOT 4.6 · GDSCRIPT</div>
+            <h3>Browser Dino Game</h3>
+            <p>An endless-runner tribute featuring dynamic scroll acceleration, parallax layers, and procedural obstacles.</p>
+            <ul class="quest-bullets">
+              <li>Procedural ground &amp; aerial obstacle spawning</li>
+              <li>Progressive speed scaling curve</li>
+              <li>Multi-layer parallax scrolling &amp; high-score tracker</li>
+            </ul>
+            <a class="btn-retro btn-card" href="https://github.com/devadarsh152/Browser_Dino_Game_Clone" target="_blank" rel="noreferrer">
+              VIEW SOURCE ON GITHUB ↗
+            </a>
+          </div>
+        </article>
+
+        <article class="retro-card project-box corruptible">
+          <div class="cartridge-media">
+            <img src="assets/maze-runner.png" alt="Maze Runner gameplay screenshot" loading="lazy" />
+            <span class="cart-tag">QUEST 03 // PUZZLE</span>
+          </div>
+          <div class="cartridge-body">
+            <div class="engine-line">GODOT 4.7 · GDSCRIPT</div>
+            <h3>Maze Runner</h3>
+            <p>A top-down forest maze adventure featuring custom tile collisions, interactive switches, and clean level transitions.</p>
+            <ul class="quest-bullets">
+              <li>Responsive multi-directional top-down movement</li>
+              <li>Custom collision layouts &amp; interactive roadblocks</li>
+              <li>Custom UI button states &amp; level reset triggers</li>
+            </ul>
+            <a class="btn-retro btn-card" href="https://github.com/devadarsh152/Maze_Runner" target="_blank" rel="noreferrer">
+              VIEW SOURCE ON GITHUB ↗
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <div class="retro-card wip-banner corruptible">
+        <span class="wip-tag">SIDE QUEST // IN DEV</span>
+        <p><strong>Action RPG Platformer</strong> — prototyping combat states, enemy AI, and platforming physics in Godot.</p>
+        <a href="https://github.com/devadarsh152?tab=repositories" target="_blank" rel="noreferrer">ALL REPOS ↗</a>
+      </div>
+    </section>
+
+    <!-- 04. JOURNEY -->
+    <section class="section wrap" id="journey">
+      <div class="section-header corruptible">
+        <span class="sec-code">STAGE 04</span>
+        <h2>QUEST LOG</h2>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="quest-log">
+        <div class="retro-card log-entry corruptible">
+          <span class="log-year">2025 — 2028</span>
+          <div>
+            <h3>B.Tech — Artificial Intelligence &amp; Data Science</h3>
+            <p>Vimal Jyothi Engineering College · Third Year · CGPA 8.95</p>
+          </div>
+        </div>
+        <div class="retro-card log-entry corruptible">
+          <span class="log-year">CURRENT</span>
+          <div>
+            <h3>2D Game Development with Godot</h3>
+            <p>Building playable prototypes, mastering gameplay loops, physics, and clean component architecture.</p>
+          </div>
+        </div>
+        <div class="retro-card log-entry corruptible">
+          <span class="log-year">NEXT UP</span>
+          <div>
+            <h3>Unreal Engine · Blueprint · Verse</h3>
+            <p>Expanding into 3D engines, visual scripting, and internship opportunities in game development.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. RESUME -->
+    <section class="section wrap" id="resume">
+      <div class="section-header corruptible">
+        <span class="sec-code">STAGE 05</span>
+        <h2>PLAYER SHEET &amp; RESUME</h2>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="retro-card resume-panel corruptible">
+        <a class="resume-thumb" href="assets/Devadarsh_E_Resume.pdf" target="_blank" rel="noreferrer" aria-label="Open Resume PDF">
+          <img src="assets/resume-preview.jpg" alt="Devadarsh E Resume Preview" loading="lazy" />
+          <span class="pdf-badge">PDF · 1 PAGE</span>
+        </a>
+        <div class="resume-details">
+          <h3>Ready for <span class="neon-amber">Player 2</span> &amp; Team Quests.</h3>
+          <p>Download or inspect my one-page resume covering education, technical skills, and Godot game projects.</p>
+          <div class="resume-btns">
+            <a class="btn-retro btn-primary" href="assets/Devadarsh_E_Resume.pdf" target="_blank" rel="noreferrer">OPEN RESUME ↗</a>
+            <a class="btn-retro btn-secondary" href="assets/Devadarsh_E_Resume.pdf" download="Devadarsh_E_Resume.pdf">DOWNLOAD PDF ↓</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. CONTACT -->
+    <section class="section wrap" id="contact">
+      <div class="retro-card final-boss-box corruptible">
+        <p class="eyebrow-retro">STAGE 06 // CO-OP MODE</p>
+        <h2>LET'S BUILD SOMETHING <span class="neon-cyan">PLAYABLE.</span></h2>
+        <p>Open to game development internships, indie collaborations, and gameplay programming roles.</p>
+        <div class="contact-links">
+          <a class="btn-retro btn-primary" href="mailto:devadarsh152@gmail.com">EMAIL ME ↗</a>
+          <a class="btn-retro btn-secondary" href="https://github.com/devadarsh152?tab=repositories" target="_blank" rel="noreferrer">GITHUB ↗</a>
+          <a class="btn-retro btn-secondary" href="https://www.linkedin.com/in/devadarsh-e-66a8a932a/" target="_blank" rel="noreferrer">LINKEDIN ↗</a>
+          <a class="btn-retro btn-ghost" href="assets/Devadarsh_E_Resume.pdf" target="_blank" rel="noreferrer">RESUME ↗</a>
+        </div>
+      </div>
+
+      <footer class="retro-footer">
+        <span>© <span id="year"></span> DEVADARSH E · BUILT WITH GODOT SPIRIT</span>
+        <button class="back-top-btn" id="backTopBtn" type="button">▲ TOP</button>
+      </footer>
+    </section>
+  </main>
+
+  <!-- Dedicated Smooth 60FPS Canvas Stage for Bug Invasion & Runner Squash Animation -->
+  <canvas id="arcadeStageCanvas" aria-hidden="true"></canvas>
+</body>
+</html>
